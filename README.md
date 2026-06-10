@@ -29,6 +29,9 @@
 
 ---
 
+<img src="/public/screenshots/ss1.PNG" width="1200" alt="screenshot1">
+
+---
 ## Instalación y uso local
 
 ```bash
